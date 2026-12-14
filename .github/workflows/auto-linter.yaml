@@ -11,3 +11,6 @@ jobs:
 
       - name: install lintener
         run: pip install ruff
+      
+      - name: check code
+        run: ruff check .
