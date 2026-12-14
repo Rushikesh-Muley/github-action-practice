@@ -1,0 +1,13 @@
+name: auto-linter my py code
+on:
+  push:
+    paths: '*.py'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone the code
+        uses: actions/checkout@v4
+
+      - name: install lintener
+        run: pip install ruff
