@@ -1,5 +1,5 @@
 # app.py
-
+# code updated 
 print("Welcome to GitHub Actions Demo")
 
 name = "DevOps Engineer"
